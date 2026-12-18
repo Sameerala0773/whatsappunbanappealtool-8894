@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">أداة طلبات فك حظر واتساب</string>
+    <string name="support_email">support@support.whatsapp.com</string>
+    <string name="default_subject">My WhatsApp account was banned by mistake</string>
+
+    <string name="tab_submit">الإرسال</string>
+    <string name="tab_query">الاستعلام</string>
+    <string name="tab_templates">القوالب</string>
+    <string name="tab_history">السجل</string>
+
+    <string name="label_remaining_quota">الرصيد اليومي المتبقي</string>
+    <string name="label_unblocked_count">الأرقام المفكوكة</string>
+    <string name="label_total_submitted">إجمالي الطلبات</string>
+
+    <string name="hint_batch_numbers">أدخل الأرقام بالصيغة الدولية (رقم في كل سطر)\nمثال:\n+967770000000\n+1234567890</string>
+    <string name="btn_prepare_queue">تجهيز القائمة</string>
+    <string name="btn_send_next">إرسال الطلب التالي</string>
+    <string name="btn_copy_appeal">نسخ الرسالة</string>
+    <string name="btn_reset_quota">إعادة تعيين الرصيد</string>
+
+    <string name="hint_query_numbers">أدخل الأرقام للاستعلام عن حالتها (رقم في كل سطر)</string>
+    <string name="btn_query_state">استعلام عن الحالة</string>
+    <string name="hint_reply_text">الصق نص رد دعم واتساب هنا لاكتشاف عبارة removed the ban واستخراج الأرقام المفكوكة تلقائياً</string>
+    <string name="btn_parse_reply">تحليل الرد واستيراد الأرقام</string>
+
+    <string name="hint_subject">عنوان رسالة البريد الإلكتروني</string>
+    <string name="hint_template">اكتب نص القالب واستخدم {phone} لمكان الرقم</string>
+    <string name="btn_add_template">إضافة قالب</string>
+    <string name="btn_save_subject">حفظ العنوان</string>
+    <string name="btn_reset_templates">استعادة القوالب الافتراضية</string>
+
+    <string name="hint_gas_url">رابط Google Apps Script Web App (اختياري للمزامنة)</string>
+    <string name="btn_save_settings">حفظ الإعدادات</string>
+    <string name="btn_clear_history">مسح السجل</string>
+    <string name="btn_send_via_gas">إرسال تلقائي عبر Apps Script</string>
+    <string name="btn_sync_from_gas">مزامنة الردود من Gmail (Apps Script)</string>
+    <string name="btn_test_gas">اختبار الاتصال والمزامنة</string>
+</resources>

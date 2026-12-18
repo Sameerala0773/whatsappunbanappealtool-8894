@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WhatsAppUnbanAppealTool" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/wa_teal_dark</item>
+        <item name="colorOnPrimary">@color/surface_white</item>
+        <item name="colorSecondary">@color/wa_teal</item>
+        <item name="colorOnSecondary">@color/surface_white</item>
+        <item name="android:statusBarColor">@color/wa_teal_dark</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+    </style>
+</resources>

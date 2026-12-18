@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wa_teal_dark">#075E54</color>
+    <color name="wa_teal">#128C7E</color>
+    <color name="wa_green">#25D366</color>
+    <color name="wa_green_soft">#E7F8EE</color>
+    <color name="bg_light">#F4F6F5</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_primary">#1A211E</color>
+    <color name="text_secondary">#5A6762</color>
+    <color name="status_unbanned">#137333</color>
+    <color name="status_unbanned_bg">#E6F4EA</color>
+    <color name="status_pending">#B06000</color>
+    <color name="status_pending_bg">#FEF7E0</color>
+    <color name="status_banned">#C5221F</color>
+    <color name="status_banned_bg">#FCE8E6</color>
+    <color name="divider">#DFE5E2</color>
+</resources>
